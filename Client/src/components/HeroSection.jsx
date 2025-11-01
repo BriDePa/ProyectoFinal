@@ -44,7 +44,7 @@ function HeroSection() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.6, duration: 0.8 }}
                     className='px-3 text-gray-700'>busca trabajos en el area informatica</motion.p>
-                <div className='flex sm:w-[40%] shadow-lg border border-gray-200 pl-3 rounded-full items-center gap-4 mx-auto'>
+                {/* <div className='flex sm:w-[40%] shadow-lg border border-gray-200 pl-3 rounded-full items-center gap-4 mx-auto'>
                     <input type="text"
                         placeholder='Busca el trabajo de tus sueños'
                         className='outline-none border-none w-full'
@@ -56,7 +56,7 @@ function HeroSection() {
                             className='h-5 w-5'
                         />
                     </Button>
-                </div>
+                </div> */}
             </motion.div>
 
 

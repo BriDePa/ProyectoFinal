@@ -54,7 +54,7 @@ export const getAllJobs = async (req, res) => {
         };
 
         const jobs = await Job.find(query).populate({
-            path: "Compañía"
+            path: "company"
         }).sort({ createdAt: -1 });
 
         // we can use more than two populate at a time
